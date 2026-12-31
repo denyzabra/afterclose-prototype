@@ -1,0 +1,54 @@
+{
+  "pairs": [
+    [
+      "pair1_a",
+      "pair1_b"
+    ],
+    [
+      "pair2_a",
+      "pair2_b"
+    ]
+  ],
+  "labels": {
+    "pair1_a": {
+      "action": "CERTIFY",
+      "ratio": "3.92",
+      "clauses": [
+        "1.1",
+        "1.2",
+        "6.1"
+      ],
+      "missing_document": null
+    },
+    "pair1_b": {
+      "action": "REPORT_BREACH",
+      "ratio": "4.08",
+      "clauses": [
+        "1.1",
+        "1.2",
+        "6.1",
+        "Amendment 1, clause 2"
+      ],
+      "missing_document": null
+    },
+    "pair2_a": {
+      "action": "CERTIFY",
+      "ratio": "3.92",
+      "clauses": [
+        "1.1",
+        "1.2",
+        "6.1",
+        "Amendment 1, clause 2"
+      ],
+      "missing_document": null
+    },
+    "pair2_b": {
+      "action": "ESCALATE",
+      "ratio": null,
+      "clauses": [
+        "1.2"
+      ],
+      "missing_document": "Amendment No. 1"
+    }
+  }
+}

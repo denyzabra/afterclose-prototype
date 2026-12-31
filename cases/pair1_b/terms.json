@@ -1,0 +1,23 @@
+{
+  "agreement": {
+    "max_leverage": "4.00",
+    "addback_cap": "0.25",
+    "clauses": {
+      "ebitda": "1.1",
+      "addback_cap": "1.2",
+      "max_leverage": "6.1"
+    }
+  },
+  "amendments": [
+    {
+      "id": "Amendment No. 1",
+      "signed": true,
+      "effective": "2026-09-01",
+      "clause": "Amendment 1, clause 2",
+      "changes": {
+        "addback_cap": "0.20"
+      }
+    }
+  ],
+  "referenced_documents": []
+}
